@@ -1,0 +1,6 @@
+session_state.json
+session_cookies.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.kiro/
